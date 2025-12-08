@@ -27,7 +27,7 @@ const MessageList = () => {
             }
             formData.append("prompt", userMessage);
 
-            const response = await fetch("http://127.0.0.1:8000/uploadfile/", {
+            const response = await fetch("https://backend-chatbot-1qwz.onrender.com/uploadfile/", {
                 method: "POST",
                 body: formData, //JSON.stringify({ prompt: userMessage 
                 });
